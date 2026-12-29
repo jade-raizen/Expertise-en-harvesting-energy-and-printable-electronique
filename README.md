@@ -148,6 +148,12 @@ Les résultats devront distinguer clairement les simulations, les données fabri
 5. **Coordination multi-accessoires** : association, révocation, tolérance aux pannes et consolidation des événements.
 6. **Essais en environnement réel** : quotidien, établissements d'accompagnement et, sous autorisations nécessaires, scénarios de forte affluence à La Mecque et à Médine.
 
+## 11. Identification textile par QR codes
+
+Une piste complémentaire sans électronique active est étudiée pour le foulard et les autres vêtements : deux QR codes distincts, intégrés discrètement à l'étiquette intérieure. Le premier donne accès à une fiche publique minimale ; le second ouvre le parcours spécialisé après authentification et contrôle des autorisations. Les codes ne contiennent aucune donnée médicale ni NIN : ils utilisent des jetons opaques révocables reliés au dossier côté serveur. La mise à jour chez le médecin est prévue par génération puis réimpression/remplacement de l'étiquette, plutôt que par écriture manuelle du QR au stylo. Les encres résistantes au lavage, temporaires et biodégradables restent à qualifier expérimentalement ; aucune formulation n'est considérée comme validée à ce stade.
+
+Détails, contraintes d'impression, confidentialité et protocole d'essais : [AURA_QR_TEXTILE.md](AURA_QR_TEXTILE.md).
+
 ## Vision
 
 **AURA cherche à intégrer une assistance discrète dans les objets familiers plutôt qu'à imposer un nouvel objet connecté à la personne.**
