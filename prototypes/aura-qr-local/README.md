@@ -1,50 +1,38 @@
-# AURA QR — application locale et tutoriel
+# AURA QR — prototype local et tutoriel textile
 
-> **Guide d'utilisation trilingue :** [Français / English / العربية — tutoriel pas à pas](TUTORIEL_PAS_A_PAS_FR_EN_AR.md)
+> **Tutoriel trilingue :** [Français / English / العربية — guide pas à pas](TUTORIEL_PAS_A_PAS_FR_EN_AR.md)
 
-Le guide accompagne l'utilisateur depuis la saisie de la fiche personne jusqu'à la génération, l'impression, la pose dans une étiquette textile et le test de lecture du QR.
+Ce guide accompagne l'utilisateur depuis la saisie de la fiche personne jusqu'à la génération du QR, l'impression, la pose dans une étiquette textile et le test de lecture.
 
-## Démarrage de l'application
-
-La distribution complète AURA QR 3.2.0 est organisée pour un lancement local multiplateforme :
-- Windows : `start-windows.bat`
-- Linux / macOS : `start-linux-macos.sh`
-- Android : `start-android-termux.sh`
-- Autres systèmes : `python3 start-local.py`
-
-Après le lancement, ouvrir l'adresse locale affichée dans un navigateur moderne. Utiliser `localhost` pour Web Crypto et l'accès caméra. L'application fonctionne localement ; aucune donnée de la fiche n'est envoyée à un service distant par le serveur statique.
-
-## Parcours dans l'interface
-
-1. **1. Fiche** — saisir les informations vérifiées de la personne.
-2. **2. QR** — choisir les options, le format normal ou compact et le mode Public seul / Privé seul / Les quatre QR.
-3. **3. Lire** — importer une image/PDF ou utiliser la caméra ; déverrouiller un QR privé avec son mot de passe.
-4. **4. Feuille** — préparer la feuille et l'impression selon le format choisi.
-5. **Aide** — consulter les indications intégrées à l'application.
-
-## Sécurité et consentement
-
-- Le QR public est lisible par toute personne qui le scanne. Le passeport et les informations médicales ne doivent être publiés que si les options de consentement correspondantes sont explicitement activées.
-- Le QR privé est chiffré ; son mot de passe doit être long, unique et transmis séparément aux personnes autorisées.
-- Ne jamais imprimer le mot de passe sur le vêtement ni l'intégrer dans le QR.
-
-## Mise en place sur textile
-
-Garder un contraste élevé et la marge blanche autour du QR. Ne pas couper, plier sur le code ni étirer le support. Intégrer le QR dans une étiquette intérieure discrète du foulard ou du vêtement, puis tester sa lecture sur plusieurs téléphones avant et après la pose et après un lavage d'essai. La résistance au lavage dépend du support, de l'encre et de la protection réellement choisis ; elle n'est pas certifiée par ce prototype.
+## Parcours du tutoriel
+1. Ouvrir l'application et choisir la langue.
+2. Saisir les informations vérifiées de la personne.
+3. Régler le consentement pour les données publiques.
+4. Choisir le format normal ou compact et le mode public/privé.
+5. Générer, imprimer et vérifier les QR.
+6. Poser le QR dans l'étiquette intérieure du foulard ou du vêtement.
+7. Tester la lecture avant et après la pose, puis après un lavage d'essai.
 
 ## Documentation
-
 - [Tutoriel pas à pas trilingue](TUTORIEL_PAS_A_PAS_FR_EN_AR.md)
 - [Index du tutoriel](README_TUTORIEL.md)
 - [Règles de génération QR](LOGIQUE_GENERATION_QR.md)
 - [État de sauvegarde et limites](ETAT_SAUVEGARDE.md)
+- [Compte rendu de validation 3.2.0](VALIDATION_3.2.0.md)
 
-## Validation technique effectuée sur la distribution 3.2.0
+## Application 3.2.0 — état de dépôt
 
-- Archive ZIP contrôlée : aucune erreur CRC.
-- 7 tests automatisés fournis : réussis.
-- 6 blocs JavaScript intégrés : syntaxe validée avec Node.js.
-- Serveur local : réponse HTTP 200 sur `/app/index.html`.
-- La tentative de lancement Chromium headless n'a pas abouti dans l'environnement d'exécution. Les essais sur téléphones, imprimante et lavage restent donc à effectuer avant une validation terrain.
+Le fichier HTML autonome AURA QR 3.2.0 a été reçu et contrôlé séparément. Les six blocs JavaScript passent le contrôle syntaxique Node.js. Les sept tests automatisés fournis dans le paquet ont réussi lors du contrôle précédent.
 
-Cette sauvegarde documentaire décrit les vérifications effectivement réalisées ; elle ne constitue pas une certification de sécurité, de compatibilité universelle ou de résistance textile.
+**Important :** le code HTML exécutable et l'archive ZIP ne figurent pas dans l'arborescence actuelle de ce dossier GitHub. Le présent dossier contient la documentation et les règles du prototype, pas encore la distribution téléchargeable. Le lien de téléchargement de l'application sera ajouté lorsque le paquet sera effectivement enregistré et vérifié dans cette branche.
+
+## Sécurité et consentement
+
+- Toute donnée présente dans le QR public est lisible par toute personne qui le scanne.
+- Le passeport et les informations médicales ne doivent être publiés qu'après consentement explicite de la personne ou de son représentant autorisé.
+- Le QR privé est chiffré ; son mot de passe doit être long, unique et transmis séparément.
+- Ne jamais imprimer le mot de passe sur le vêtement ni l'intégrer au QR.
+
+## Pose sur textile
+
+Garder un contraste élevé et la marge blanche autour du QR. Ne pas couper, plier sur le code ni étirer le support. Intégrer le QR dans une étiquette intérieure discrète. Tester la lecture sur plusieurs téléphones avant et après la pose, puis après un lavage d'essai. La résistance au lavage dépend des matériaux et du procédé ; elle n'est pas certifiée par ce prototype.
