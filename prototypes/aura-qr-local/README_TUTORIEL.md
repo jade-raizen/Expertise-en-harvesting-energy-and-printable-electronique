@@ -1,5 +1,11 @@
 # Tutoriel AURA QR — FR / EN / AR
 
-- `TUTORIEL_PAS_A_PAS_FR_EN_AR.md` : guide complet en français, anglais et arabe, de la saisie de la fiche personne à la pose et au test du QR sur textile.
+**[Lire le guide pas à pas](TUTORIEL_PAS_A_PAS_FR_EN_AR.md)**
 
-Le PDF illustré et l'affiche PNG sont inclus dans la distribution locale fournie avec cette livraison. Le mot de passe d'exemple visible dans les captures source a été masqué dans les supports distribués.
+Le guide couvre le parcours complet : ouverture de l'application, sélection de langue, saisie de la fiche personne, consentement de publication, choix du format et du mode public/privé, génération, impression, pose dans une étiquette textile, puis lecture et vérification.
+
+## Sécurité
+Le QR public est lisible par toute personne qui le scanne. Le QR privé est chiffré et son mot de passe doit être transmis séparément.
+
+## État des supports
+Le guide Markdown est consultable directement dans GitHub. Le PDF illustré et l'image de couverture fournis ont été vérifiés localement, mais ne sont pas encore déposés dans ce dossier GitHub. Le HTML et le ZIP de l'application 3.2.0 ne sont pas encore dans ce dépôt.
