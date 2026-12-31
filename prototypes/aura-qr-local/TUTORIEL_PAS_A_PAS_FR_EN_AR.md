@@ -15,6 +15,10 @@
 12. **Tester.** Scanner avec plusieurs téléphones avant la pose définitive, après couture/pose et après un lavage d'essai. La résistance au lavage dépend des matériaux et doit être vérifiée ; elle n'est pas certifiée par le prototype.
 13. **Lire.** Dans l'onglet Lire, choisir une image, capture ou PDF, ou utiliser la caméra. Pour un QR privé, saisir le mot de passe et cliquer sur Déverrouiller. Le déchiffrement se fait localement.
 
+### Photos des étapes — français
+
+Les 23 visuels de cette partie sont disponibles dans l'[archive des photos du tutoriel](Tutoriel_QR_photos.zip) (`photos_fr/`).
+
 ## English
 1. **Start.** Extract the AURA QR 3.2.0 package, run the launcher for Windows, Linux/macOS, or Android/Termux, and open the local address shown. Use localhost for Web Crypto and camera access.
 2. **Language.** Select Français, العربية, or English at the top.
@@ -30,6 +34,10 @@
 12. **Test.** Scan with several phones before final attachment, after sewing/attachment, and after a trial wash. Wash resistance depends on materials and must be tested; it is not certified by this prototype.
 13. **Read.** In the Read tab, choose an image, screenshot, or PDF, or use the camera. For a private QR, enter the password and click Unlock. Decryption occurs locally.
 
+### Step photos — English
+
+The 23 visuals for this section are available in the [tutorial photo archive](Tutoriel_QR_photos.zip) (`photos_en/`).
+
 ## العربية
 1. **التشغيل.** فك ضغط حزمة AURA QR 3.2.0، ثم شغّل ملف التشغيل المناسب لنظام Windows أو Linux/macOS أو Android/Termux، وافتح العنوان المحلي الظاهر. استخدم localhost لتفعيل Web Crypto والكاميرا.
 2. **اللغة.** اختر الفرنسية أو العربية أو الإنجليزية من أعلى الواجهة.
@@ -44,6 +52,10 @@
 11. **التثبيت.** قص الملصق دون لمس الرمز أو هامشه، ثم ضعه داخل ملصق داخلي غير ظاهر في الوشاح أو الملابس. استخدم خامة وحماية متوافقتين مع النسيج.
 12. **الاختبار.** امسح الرمز بهواتف متعددة قبل التثبيت النهائي وبعد الخياطة أو التثبيت وبعد غسلة تجريبية. تعتمد مقاومة الغسيل على المواد ويجب اختبارها؛ ولا يقدم النموذج الأولي شهادة بذلك.
 13. **القراءة.** في تبويب قراءة اختر صورة أو لقطة شاشة أو PDF أو استخدم الكاميرا. إذا كان QR خاصاً، أدخل كلمة المرور واضغط فتح. يتم فك التشفير محلياً.
+
+### صور الخطوات — العربية
+
+الصور الثلاث والعشرون لهذا القسم متاحة في [أرشيف صور الدليل](Tutoriel_QR_photos.zip) (`photos_ar/`).
 
 ---
 **Limite de validation / Validation limit / حدود التحقق :** les 7 tests automatisés et le contrôle de syntaxe JavaScript réussissent. Le navigateur headless a été bloqué par l'environnement d'exécution ; les essais réels sur téléphones, imprimante et lavage restent à effectuer.
